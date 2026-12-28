@@ -12,9 +12,9 @@
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
-    "@fontsource-variable/instrument-sans": "^5.3.1",
-    "@fontsource-variable/jetbrains-mono": "^5.3.1",
-    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@fontsource-variable/instrument-sans": "^6.0.0",
+    "@fontsource-variable/jetbrains-mono": "^6.0.0",
+    "@fontsource-variable/space-grotesk": "^6.0.0",
     "fflate": "^0.8.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
